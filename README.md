@@ -47,10 +47,6 @@ The goal of this system is to help students understand their weaknesses and impr
 
 ---
 
-## Project Structure
-
----
-
 ## Future Improvements
 
 - AI based question recommendation
@@ -59,6 +55,29 @@ The goal of this system is to help students understand their weaknesses and impr
 - Mobile application integration
 
 ---
+
+---
+
+## How to Run the Project
+
+1. Clone the repository
+
+git clone https://github.com/RanaganathAUCSE/ml-adaptive-study-planner
+
+2. Install required libraries
+
+pip install streamlit pandas numpy scikit-learn
+
+3. Run the Streamlit application
+
+streamlit run app.py
+
+4. Open the browser and use the application.
+
+
+
+
+
 
 ## Author
 
